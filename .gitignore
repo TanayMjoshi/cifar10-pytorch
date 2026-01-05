@@ -1,0 +1,15 @@
+.DS_Store
+
+*.pt
+*.pth
+
+__pycache__/
+*.pyc
+.env
+
+# data
+data/*
+!data/README.md
+
+# notebooks
+.ipynb_checkpoints/
